@@ -1,0 +1,14 @@
+[
+  {
+    "id": "seed-important",
+    "topic": "SMB price reductions and low-cost AI bundles",
+    "rating": "Important",
+    "comment": "Prioritize affordability threats."
+  },
+  {
+    "id": "seed-ignore",
+    "topic": "Enterprise-only compliance updates",
+    "rating": "Ignore",
+    "comment": "Deprioritize unless directly relevant."
+  }
+]

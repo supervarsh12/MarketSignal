@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Nimbus",
+    "description": "Affordable workflow and task-management SaaS for small teams.",
+    "segment": "SMB",
+    "product": "Nimbus Pro",
+    "fictional": true
+  },
+  {
+    "name": "ApexFlow",
+    "description": "Enterprise-grade workflow automation and governance platform.",
+    "segment": "Enterprise",
+    "product": "ApexFlow Enterprise",
+    "fictional": true
+  },
+  {
+    "name": "OrbitDesk",
+    "description": "Customer support and help-desk software for service teams.",
+    "segment": "Mid-market",
+    "product": "OrbitDesk Support",
+    "fictional": true
+  },
+  {
+    "name": "NovaStack",
+    "description": "AI-first collaboration and knowledge-sharing platform.",
+    "segment": "SMB / Mid-market",
+    "product": "NovaStack Workspace",
+    "fictional": true
+  },
+  {
+    "name": "Vaultora",
+    "description": "Security-first workflow platform for regulated industries.",
+    "segment": "Enterprise",
+    "product": "Vaultora SecureFlow",
+    "fictional": true
+  }
+]

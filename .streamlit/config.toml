@@ -1,0 +1,15 @@
+[theme]
+base="dark"
+primaryColor="#8675F6"
+backgroundColor="#0B0E16"
+secondaryBackgroundColor="#151A26"
+textColor="#EFF2FA"
+borderColor="#2B3243"
+showWidgetBorder=true
+baseRadius="0.55rem"
+font="sans serif"
+[theme.sidebar]
+backgroundColor="#101420"
+secondaryBackgroundColor="#1C2234"
+[client]
+toolbarMode="minimal"

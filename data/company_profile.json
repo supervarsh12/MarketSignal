@@ -1,0 +1,16 @@
+{
+  "company": "PulseWork (fictional)",
+  "user": "Priya",
+  "role": "Product manager",
+  "priorities": [
+    "Small-business pricing",
+    "AI product features",
+    "Actionable recommendations",
+    "Enterprise threat detection"
+  ],
+  "lower_priority": [
+    "Enterprise-only compliance changes",
+    "General brand marketing with no product change"
+  ],
+  "goal": "Identify emerging threats and opportunities for an affordable workflow product."
+}

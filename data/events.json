@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "novastack-01",
+    "company": "NovaStack",
+    "date": "2026-01-03",
+    "category": "product",
+    "detail": "Launched real-time document collaboration.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "nimbus-02",
+    "company": "Nimbus",
+    "date": "2026-01-08",
+    "category": "hiring",
+    "detail": "Opened three roles for applied AI engineers.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "apexflow-01",
+    "company": "ApexFlow",
+    "date": "2026-01-11",
+    "category": "product",
+    "detail": "Launched enterprise workflow audit logs.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "orbitdesk-02",
+    "company": "OrbitDesk",
+    "date": "2026-01-12",
+    "category": "pricing",
+    "detail": "Introduced $39/month per-agent standard pricing.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "orbitdesk-01",
+    "company": "OrbitDesk",
+    "date": "2026-01-14",
+    "category": "product",
+    "detail": "Released a shared customer support inbox.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "apexflow-02",
+    "company": "ApexFlow",
+    "date": "2026-01-15",
+    "category": "hiring",
+    "detail": "Recruited two enterprise account managers.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "vaultora-02",
+    "company": "Vaultora",
+    "date": "2026-01-15",
+    "category": "pricing",
+    "detail": "Introduced $49/user/month secure tier.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "apexflow-25",
+    "company": "ApexFlow",
+    "date": "2026-01-25",
+    "category": "feature",
+    "detail": "Added SOC 2 Type II attestation page to trust center.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "nimbus-01",
+    "company": "Nimbus",
+    "date": "2026-01-25",
+    "category": "pricing",
+    "detail": "Introduced $24/month Pro plan for small teams.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "novastack-02",
+    "company": "NovaStack",
+    "date": "2026-01-25",
+    "category": "hiring",
+    "detail": "Hired four AI research engineers.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "vaultora-01",
+    "company": "Vaultora",
+    "date": "2026-01-26",
+    "category": "product",
+    "detail": "Released encrypted workflow vault for teams.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "vaultora-04",
+    "company": "Vaultora",
+    "date": "2026-02-02",
+    "category": "strategy",
+    "detail": "Committed to zero-trust architecture by Q3.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "novastack-03",
+    "company": "NovaStack",
+    "date": "2026-02-03",
+    "category": "pricing",
+    "detail": "Introduced $18/month team plan with AI credits.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "vaultora-03",
+    "company": "Vaultora",
+    "date": "2026-02-04",
+    "category": "hiring",
+    "detail": "Hired a chief information security officer.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "novastack-04",
+    "company": "NovaStack",
+    "date": "2026-02-06",
+    "category": "feature",
+    "detail": "Released semantic search across workspaces.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "apexflow-03",
+    "company": "ApexFlow",
+    "date": "2026-02-10",
+    "category": "pricing",
+    "detail": "Introduced custom annual contracts.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "orbitdesk-04",
+    "company": "OrbitDesk",
+    "date": "2026-02-10",
+    "category": "marketing",
+    "detail": "Started a campaign targeting mid-market service teams.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "vaultora-23",
+    "company": "Vaultora",
+    "date": "2026-02-10",
+    "category": "feature",
+    "detail": "Added multi-factor authentication enforcement.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "nimbus-04",
+    "company": "Nimbus",
+    "date": "2026-02-11",
+    "category": "partnership",
+    "detail": "Announced a reseller pilot for small agencies.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "novastack-23",
+    "company": "NovaStack",
+    "date": "2026-02-14",
+    "category": "expansion",
+    "detail": "Opened a design hub in Berlin.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "nimbus-25",
+    "company": "Nimbus",
+    "date": "2026-02-16",
+    "category": "hiring",
+    "detail": "Hired two customer support specialists for SMB onboarding.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "orbitdesk-03",
+    "company": "OrbitDesk",
+    "date": "2026-02-17",
+    "category": "hiring",
+    "detail": "Opened customer success specialist roles.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "orbitdesk-23",
+    "company": "OrbitDesk",
+    "date": "2026-02-17",
+    "category": "expansion",
+    "detail": "Opened a support operations center in Dublin.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "nimbus-03",
+    "company": "Nimbus",
+    "date": "2026-02-18",
+    "category": "product",
+    "detail": "Released basic workflow templates.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "apexflow-04",
+    "company": "ApexFlow",
+    "date": "2026-02-19",
+    "category": "partnership",
+    "detail": "Opened a pilot with an enterprise IT consultancy.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "nimbus-06",
+    "company": "Nimbus",
+    "date": "2026-03-04",
+    "category": "product",
+    "detail": "Added email summarization beta.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "apexflow-05",
+    "company": "ApexFlow",
+    "date": "2026-03-06",
+    "category": "product",
+    "detail": "Added single sign-on support.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "vaultora-06",
+    "company": "Vaultora",
+    "date": "2026-03-10",
+    "category": "product",
+    "detail": "Achieved SOC 2 Type II certification.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "novastack-05",
+    "company": "NovaStack",
+    "date": "2026-03-13",
+    "category": "marketing",
+    "detail": "Ran an 'AI-first workplace' campaign.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "orbitdesk-05",
+    "company": "OrbitDesk",
+    "date": "2026-03-13",
+    "category": "product",
+    "detail": "Added sentiment labels to tickets.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "novastack-06",
+    "company": "NovaStack",
+    "date": "2026-03-15",
+    "category": "partnership",
+    "detail": "Integrated with a popular video-meeting app.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "orbitdesk-06",
+    "company": "OrbitDesk",
+    "date": "2026-03-15",
+    "category": "partnership",
+    "detail": "Piloted a help-desk migration integration.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "apexflow-06",
+    "company": "ApexFlow",
+    "date": "2026-03-16",
+    "category": "marketing",
+    "detail": "Published a governance webinar for large IT teams.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "nimbus-26",
+    "company": "Nimbus",
+    "date": "2026-03-17",
+    "category": "expansion",
+    "detail": "Opened a remote support hub in Lisbon.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "nimbus-05",
+    "company": "Nimbus",
+    "date": "2026-03-18",
+    "category": "pricing",
+    "detail": "Introduced a 14-day Pro trial.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "vaultora-05",
+    "company": "Vaultora",
+    "date": "2026-03-19",
+    "category": "product",
+    "detail": "Added end-to-end encryption for files.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "apexflow-08",
+    "company": "ApexFlow",
+    "date": "2026-04-02",
+    "category": "product",
+    "detail": "Added granular administrator permissions.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "apexflow-07",
+    "company": "ApexFlow",
+    "date": "2026-04-03",
+    "category": "hiring",
+    "detail": "Created a security engineering team.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "orbitdesk-08",
+    "company": "OrbitDesk",
+    "date": "2026-04-05",
+    "category": "pricing",
+    "detail": "Added a seat bundle discount.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "novastack-24",
+    "company": "NovaStack",
+    "date": "2026-04-07",
+    "category": "feature",
+    "detail": "Added granular workspace permissions.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "orbitdesk-07",
+    "company": "OrbitDesk",
+    "date": "2026-04-07",
+    "category": "product",
+    "detail": "Released multilingual ticket routing.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "novastack-07",
+    "company": "NovaStack",
+    "date": "2026-04-08",
+    "category": "hiring",
+    "detail": "Posted five machine-learning engineer roles.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "vaultora-24",
+    "company": "Vaultora",
+    "date": "2026-04-10",
+    "category": "expansion",
+    "detail": "Opened a security operations center in Dublin.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "nimbus-08",
+    "company": "Nimbus",
+    "date": "2026-04-14",
+    "category": "hiring",
+    "detail": "Hired a product lead focused on AI workflows.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "novastack-08",
+    "company": "NovaStack",
+    "date": "2026-04-15",
+    "category": "expansion",
+    "detail": "Provisioned GPU clusters for model inference.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "vaultora-07",
+    "company": "Vaultora",
+    "date": "2026-04-16",
+    "category": "hiring",
+    "detail": "Posted compliance auditor roles for finance.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "vaultora-08",
+    "company": "Vaultora",
+    "date": "2026-04-17",
+    "category": "product",
+    "detail": "Released granular access controls.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "nimbus-09",
+    "company": "Nimbus",
+    "date": "2026-04-20",
+    "category": "marketing",
+    "detail": "Promoted savings for teams under 20 employees.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "nimbus-27",
+    "company": "Nimbus",
+    "date": "2026-04-23",
+    "category": "partnership",
+    "detail": "Integrated with a popular calendar app.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "apexflow-26",
+    "company": "ApexFlow",
+    "date": "2026-04-25",
+    "category": "feature",
+    "detail": "Introduced advanced admin audit trails.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "nimbus-07",
+    "company": "Nimbus",
+    "date": "2026-04-26",
+    "category": "product",
+    "detail": "Expanded AI assistant beta to 100 accounts.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "orbitdesk-24",
+    "company": "OrbitDesk",
+    "date": "2026-05-03",
+    "category": "feature",
+    "detail": "Added SLA tracking and breach alerts.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "apexflow-10",
+    "company": "ApexFlow",
+    "date": "2026-05-05",
+    "category": "product",
+    "detail": "Moved advanced support to a premium tier.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "nimbus-10",
+    "company": "Nimbus",
+    "date": "2026-05-05",
+    "category": "pricing",
+    "detail": "Added annual billing discounts of 15%.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "orbitdesk-09",
+    "company": "OrbitDesk",
+    "date": "2026-05-07",
+    "category": "hiring",
+    "detail": "Recruited a machine learning engineer for language tools.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "orbitdesk-10",
+    "company": "OrbitDesk",
+    "date": "2026-05-09",
+    "category": "product",
+    "detail": "Introduced automatic draft replies beta.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "nimbus-11",
+    "company": "Nimbus",
+    "date": "2026-05-11",
+    "category": "feature",
+    "detail": "Released mobile workflow checkout.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "novastack-09",
+    "company": "NovaStack",
+    "date": "2026-05-14",
+    "category": "product",
+    "detail": "Released AI meeting-summary beta.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "novastack-10",
+    "company": "NovaStack",
+    "date": "2026-05-17",
+    "category": "pricing",
+    "detail": "Added an AI Pro tier at $29/month.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "apexflow-09",
+    "company": "ApexFlow",
+    "date": "2026-05-20",
+    "category": "expansion",
+    "detail": "Opened a European data residency region (Frankfurt).",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "vaultora-09",
+    "company": "Vaultora",
+    "date": "2026-05-21",
+    "category": "expansion",
+    "detail": "Opened a dedicated government cloud region.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "vaultora-10",
+    "company": "Vaultora",
+    "date": "2026-05-24",
+    "category": "pricing",
+    "detail": "Introduced volume discounts for federal contracts.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "nimbus-28",
+    "company": "Nimbus",
+    "date": "2026-06-04",
+    "category": "marketing",
+    "detail": "Ran a productivity webinar for freelancers.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "orbitdesk-12",
+    "company": "OrbitDesk",
+    "date": "2026-06-05",
+    "category": "partnership",
+    "detail": "Added integration with a major commerce provider.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "vaultora-12",
+    "company": "Vaultora",
+    "date": "2026-06-07",
+    "category": "product",
+    "detail": "Added immutable audit logs.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "nimbus-13",
+    "company": "Nimbus",
+    "date": "2026-06-08",
+    "category": "partnership",
+    "detail": "Launched marketplace listing for CRM integration.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "apexflow-12",
+    "company": "ApexFlow",
+    "date": "2026-06-14",
+    "category": "product",
+    "detail": "Released audit export to CSV.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "orbitdesk-11",
+    "company": "OrbitDesk",
+    "date": "2026-06-17",
+    "category": "marketing",
+    "detail": "Promoted average response-time improvements.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "vaultora-11",
+    "company": "Vaultora",
+    "date": "2026-06-17",
+    "category": "partnership",
+    "detail": "Signed a reseller deal with a systems integrator.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "nimbus-12",
+    "company": "Nimbus",
+    "date": "2026-06-20",
+    "category": "product",
+    "detail": "Expanded AI assistant beta to 200 accounts.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "novastack-12",
+    "company": "NovaStack",
+    "date": "2026-06-20",
+    "category": "marketing",
+    "detail": "Published benchmark claims vs generic chat tools.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "apexflow-11",
+    "company": "ApexFlow",
+    "date": "2026-06-21",
+    "category": "partnership",
+    "detail": "Announced integration with a major identity vendor.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "novastack-11",
+    "company": "NovaStack",
+    "date": "2026-06-21",
+    "category": "feature",
+    "detail": "Launched AI task auto-assignment.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "novastack-25",
+    "company": "NovaStack",
+    "date": "2026-06-25",
+    "category": "hiring",
+    "detail": "Hired three developer advocates for AI APIs.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "vaultora-25",
+    "company": "Vaultora",
+    "date": "2026-06-27",
+    "category": "feature",
+    "detail": "Released data-loss-prevention policies.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "apexflow-27",
+    "company": "ApexFlow",
+    "date": "2026-06-28",
+    "category": "hiring",
+    "detail": "Hired three enterprise solutions engineers.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "novastack-14",
+    "company": "NovaStack",
+    "date": "2026-07-05",
+    "category": "product",
+    "detail": "Opened AI workspace to all paid teams.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "nimbus-15",
+    "company": "Nimbus",
+    "date": "2026-07-08",
+    "category": "expansion",
+    "detail": "Provisioned GPU-backed inference infrastructure for AI features.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "orbitdesk-13",
+    "company": "OrbitDesk",
+    "date": "2026-07-08",
+    "category": "product",
+    "detail": "Released knowledge-base suggestions.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "orbitdesk-14",
+    "company": "OrbitDesk",
+    "date": "2026-07-13",
+    "category": "pricing",
+    "detail": "Added a separate AI reply package.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "vaultora-13",
+    "company": "Vaultora",
+    "date": "2026-07-13",
+    "category": "hiring",
+    "detail": "Hired healthcare privacy and HIPAA specialists.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "nimbus-14",
+    "company": "Nimbus",
+    "date": "2026-07-14",
+    "category": "hiring",
+    "detail": "Listed two inference optimization engineering roles.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "vaultora-14",
+    "company": "Vaultora",
+    "date": "2026-07-14",
+    "category": "marketing",
+    "detail": "Ran a trust-and-compliance campaign for banks.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "novastack-13",
+    "company": "NovaStack",
+    "date": "2026-07-15",
+    "category": "hiring",
+    "detail": "Hired an AI safety and alignment lead.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "vaultora-26",
+    "company": "Vaultora",
+    "date": "2026-07-15",
+    "category": "feature",
+    "detail": "Achieved ISO 27001 certification.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "orbitdesk-25",
+    "company": "OrbitDesk",
+    "date": "2026-07-18",
+    "category": "feature",
+    "detail": "Released customer satisfaction (CSAT) dashboards.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "apexflow-13",
+    "company": "ApexFlow",
+    "date": "2026-07-20",
+    "category": "hiring",
+    "detail": "Posted roles for regulated-industry solution architects.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "apexflow-14",
+    "company": "ApexFlow",
+    "date": "2026-07-25",
+    "category": "marketing",
+    "detail": "Started a campaign aimed at large IT teams.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "nimbus-16",
+    "company": "Nimbus",
+    "date": "2026-08-01",
+    "category": "product",
+    "detail": "Introduced AI action suggestions in workflow editor.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "novastack-16",
+    "company": "NovaStack",
+    "date": "2026-08-02",
+    "category": "pricing",
+    "detail": "Cut team plan from $18 to $15/month.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "orbitdesk-16",
+    "company": "OrbitDesk",
+    "date": "2026-08-05",
+    "category": "product",
+    "detail": "Added automated quality review for support conversations.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "novastack-26",
+    "company": "NovaStack",
+    "date": "2026-08-06",
+    "category": "expansion",
+    "detail": "Launched a public API for AI workspace automation.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "novastack-15",
+    "company": "NovaStack",
+    "date": "2026-08-11",
+    "category": "partnership",
+    "detail": "Partnered with an AI model provider.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "vaultora-16",
+    "company": "Vaultora",
+    "date": "2026-08-12",
+    "category": "partnership",
+    "detail": "Piloted with a regional bank.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "apexflow-16",
+    "company": "ApexFlow",
+    "date": "2026-08-16",
+    "category": "partnership",
+    "detail": "Expanded the consultancy pilot to three regions.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "vaultora-15",
+    "company": "Vaultora",
+    "date": "2026-08-18",
+    "category": "product",
+    "detail": "Launched data residency controls for EU/UK.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "nimbus-29",
+    "company": "Nimbus",
+    "date": "2026-08-23",
+    "category": "pricing",
+    "detail": "Introduced a non-profit discount tier.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "vaultora-27",
+    "company": "Vaultora",
+    "date": "2026-08-23",
+    "category": "hiring",
+    "detail": "Hired two cryptography engineers.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "apexflow-15",
+    "company": "ApexFlow",
+    "date": "2026-08-24",
+    "category": "product",
+    "detail": "Launched policy approval workflow beta.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "orbitdesk-15",
+    "company": "OrbitDesk",
+    "date": "2026-08-26",
+    "category": "hiring",
+    "detail": "Opened a conversational AI quality role.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "nimbus-17",
+    "company": "Nimbus",
+    "date": "2026-08-28",
+    "category": "marketing",
+    "detail": "Published a case study on SMB onboarding with AI.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "vaultora-17",
+    "company": "Vaultora",
+    "date": "2026-09-01",
+    "category": "pricing",
+    "detail": "Launched a government flat-fee licensing program.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "apexflow-18",
+    "company": "ApexFlow",
+    "date": "2026-09-08",
+    "category": "hiring",
+    "detail": "Hired a healthcare compliance lead.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "apexflow-28",
+    "company": "ApexFlow",
+    "date": "2026-09-08",
+    "category": "expansion",
+    "detail": "Launched an APAC sales headquarters in Singapore.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "nimbus-19",
+    "company": "Nimbus",
+    "date": "2026-09-10",
+    "category": "product",
+    "detail": "Opened AI assistant to all Pro subscribers.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "novastack-18",
+    "company": "NovaStack",
+    "date": "2026-09-11",
+    "category": "marketing",
+    "detail": "Ran a back-to-school AI productivity campaign.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "novastack-17",
+    "company": "NovaStack",
+    "date": "2026-09-12",
+    "category": "product",
+    "detail": "Launched 'NovaStack AI' suite (draft, summarize, act).",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "orbitdesk-17",
+    "company": "OrbitDesk",
+    "date": "2026-09-12",
+    "category": "marketing",
+    "detail": "Launched a campaign for support team managers.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "vaultora-28",
+    "company": "Vaultora",
+    "date": "2026-09-16",
+    "category": "feature",
+    "detail": "Added client-side encryption option.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "vaultora-18",
+    "company": "Vaultora",
+    "date": "2026-09-17",
+    "category": "product",
+    "detail": "Released secure e-signature workflow.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "nimbus-18",
+    "company": "Nimbus",
+    "date": "2026-09-19",
+    "category": "pricing",
+    "detail": "Cut Pro monthly price from $24 to $19.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "orbitdesk-26",
+    "company": "OrbitDesk",
+    "date": "2026-09-20",
+    "category": "hiring",
+    "detail": "Hired two AI language specialists.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "orbitdesk-18",
+    "company": "OrbitDesk",
+    "date": "2026-09-23",
+    "category": "pricing",
+    "detail": "Bundled AI reply credits with the growth tier.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "novastack-27",
+    "company": "NovaStack",
+    "date": "2026-09-27",
+    "category": "feature",
+    "detail": "Released AI citation and source tracking.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "apexflow-17",
+    "company": "ApexFlow",
+    "date": "2026-09-28",
+    "category": "pricing",
+    "detail": "Introduced a volume-based enterprise plan.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "nimbus-20",
+    "company": "Nimbus",
+    "date": "2026-10-03",
+    "category": "hiring",
+    "detail": "Advertised AI personalization and growth roles.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "nimbus-21",
+    "company": "Nimbus",
+    "date": "2026-10-03",
+    "category": "pricing",
+    "detail": "Tested a $9 add-on for advanced AI automations.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "apexflow-19",
+    "company": "ApexFlow",
+    "date": "2026-10-07",
+    "category": "product",
+    "detail": "Released data residency controls.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "novastack-28",
+    "company": "NovaStack",
+    "date": "2026-10-07",
+    "category": "partnership",
+    "detail": "Integrated with a leading cloud storage provider.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "orbitdesk-19",
+    "company": "OrbitDesk",
+    "date": "2026-10-08",
+    "category": "product",
+    "detail": "Released escalation prediction beta.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "vaultora-19",
+    "company": "Vaultora",
+    "date": "2026-10-08",
+    "category": "hiring",
+    "detail": "Hired a public-sector solutions director.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "novastack-19",
+    "company": "NovaStack",
+    "date": "2026-10-09",
+    "category": "hiring",
+    "detail": "Hired two AI product managers.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "vaultora-20",
+    "company": "Vaultora",
+    "date": "2026-10-10",
+    "category": "strategy",
+    "detail": "Prioritized finance and healthcare verticals in 2027 roadmap.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "apexflow-29",
+    "company": "ApexFlow",
+    "date": "2026-10-11",
+    "category": "feature",
+    "detail": "Added HIPAA-aligned handling for health data.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "nimbus-30",
+    "company": "Nimbus",
+    "date": "2026-10-13",
+    "category": "feature",
+    "detail": "Added dark mode and keyboard shortcuts.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "apexflow-21",
+    "company": "ApexFlow",
+    "date": "2026-10-15",
+    "category": "strategy",
+    "detail": "Prioritized regulated verticals (finance, healthcare) in roadmap.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "apexflow-20",
+    "company": "ApexFlow",
+    "date": "2026-10-16",
+    "category": "hiring",
+    "detail": "Opened a compliance product manager role.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "vaultora-29",
+    "company": "Vaultora",
+    "date": "2026-10-17",
+    "category": "expansion",
+    "detail": "Expanded federal sales team.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "novastack-20",
+    "company": "NovaStack",
+    "date": "2026-10-20",
+    "category": "feature",
+    "detail": "Added AI-powered workspace recommendations.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "orbitdesk-27",
+    "company": "OrbitDesk",
+    "date": "2026-10-20",
+    "category": "expansion",
+    "detail": "Expanded the outsourcing pilot to two more languages.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "orbitdesk-20",
+    "company": "OrbitDesk",
+    "date": "2026-10-24",
+    "category": "partnership",
+    "detail": "Started a pilot with an outsourcing provider.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "novastack-21",
+    "company": "NovaStack",
+    "date": "2026-11-01",
+    "category": "pricing",
+    "detail": "Introduced annual AI bundle with 20% off.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "orbitdesk-29",
+    "company": "OrbitDesk",
+    "date": "2026-11-03",
+    "category": "marketing",
+    "detail": "Published a support-leadership benchmark report.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "novastack-29",
+    "company": "NovaStack",
+    "date": "2026-11-04",
+    "category": "feature",
+    "detail": "Added multilingual AI workspace support.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "nimbus-22",
+    "company": "Nimbus",
+    "date": "2026-11-06",
+    "category": "product",
+    "detail": "Released usage dashboard for AI features.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "orbitdesk-28",
+    "company": "OrbitDesk",
+    "date": "2026-11-06",
+    "category": "feature",
+    "detail": "Added voice-call transcription and logging.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "orbitdesk-30",
+    "company": "OrbitDesk",
+    "date": "2026-11-07",
+    "category": "partnership",
+    "detail": "Joined a customer-experience software alliance.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "orbitdesk-21",
+    "company": "OrbitDesk",
+    "date": "2026-11-09",
+    "category": "product",
+    "detail": "Launched AI-powered ticket summarization.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "apexflow-30",
+    "company": "ApexFlow",
+    "date": "2026-11-11",
+    "category": "strategy",
+    "detail": "Restructured sales team around named enterprise accounts.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "apexflow-24",
+    "company": "ApexFlow",
+    "date": "2026-11-17",
+    "category": "partnership",
+    "detail": "Signed a framework agreement with a hospital network.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "nimbus-23",
+    "company": "Nimbus",
+    "date": "2026-11-17",
+    "category": "marketing",
+    "detail": "Started a small-business campaign highlighting low-cost AI.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "apexflow-22",
+    "company": "ApexFlow",
+    "date": "2026-11-18",
+    "category": "product",
+    "detail": "Added AI-assisted audit summaries to private beta.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "nimbus-24",
+    "company": "Nimbus",
+    "date": "2026-11-18",
+    "category": "strategy",
+    "detail": "Shifted roadmap to prioritize AI over general workflow features.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "orbitdesk-22",
+    "company": "OrbitDesk",
+    "date": "2026-11-18",
+    "category": "strategy",
+    "detail": "Shifted go-to-market toward AI-augmented support desks.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "vaultora-21",
+    "company": "Vaultora",
+    "date": "2026-11-18",
+    "category": "product",
+    "detail": "Added AI-assisted redaction for confidential documents.",
+    "source": "Fictional hackathon scenario"
+  },
+  {
+    "id": "vaultora-30",
+    "company": "Vaultora",
+    "date": "2026-11-19",
+    "category": "marketing",
+    "detail": "Published a compliance-readiness benchmark.",
+    "source": "Fictional job board posting"
+  },
+  {
+    "id": "apexflow-23",
+    "company": "ApexFlow",
+    "date": "2026-11-21",
+    "category": "marketing",
+    "detail": "Promoted governance features at a fictional enterprise expo.",
+    "source": "Fictional press release"
+  },
+  {
+    "id": "novastack-22",
+    "company": "NovaStack",
+    "date": "2026-11-21",
+    "category": "strategy",
+    "detail": "Rebranded as an AI-native collaboration company.",
+    "source": "Fictional partnership announcement"
+  },
+  {
+    "id": "vaultora-22",
+    "company": "Vaultora",
+    "date": "2026-11-26",
+    "category": "partnership",
+    "detail": "Signed a framework agreement with a hospital network.",
+    "source": "Fictional company blog post"
+  },
+  {
+    "id": "novastack-30",
+    "company": "NovaStack",
+    "date": "2026-11-27",
+    "category": "marketing",
+    "detail": "Published an AI adoption report for SMBs.",
+    "source": "Fictional hackathon scenario"
+  }
+]
